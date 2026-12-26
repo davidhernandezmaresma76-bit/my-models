@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://addons/ember_status/status_overlay.gdshader" id="1"]
+
+[resource]
+render_priority = 1
+shader = ExtResource("1")
+shader_parameter/mode = 1
+shader_parameter/intensity = 1.0
+shader_parameter/core_color = Color(0.9412, 0.9922, 1.0000, 1)
+shader_parameter/primary_color = Color(0.2000, 0.8392, 1.0000, 1)
+shader_parameter/secondary_color = Color(0.0000, 0.2824, 0.7216, 1)
+shader_parameter/grow = 0.012
+shader_parameter/pattern_scale = 1.0
+shader_parameter/brightness = 1.85
